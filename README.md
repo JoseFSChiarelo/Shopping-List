@@ -24,8 +24,6 @@ Permite adicionar e remover itens da lista, ajudando no controle das suas compra
 ---
 
 ## 🖼️ Prévia do projeto
+<img width="745" height="774" alt="Captura de tela 2025-10-06 143839" src="https://github.com/user-attachments/assets/2230100f-f2d4-4780-b31f-5576d3cd6436" />
 
-*(Adicione uma imagem ou GIF do seu projeto rodando)*  
-Exemplo:  
-```markdown
-![Preview do Projeto](./assets/preview.png)
+
